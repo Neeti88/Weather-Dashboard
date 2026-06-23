@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Dashboard Pro</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="theme-toggle">
+<button id="themeBtn">
+<i class="fa-solid fa-moon"></i>
+</button>
+</div>
+
+<div class="container">
+
+<div class="header">
+<h1>🌦 Weather Dashboard
+</h1>
+<p>Real-Time Weather Information</p>
+</div>
+
+<div class="search-box">
+
+<input
+type="text"
+id="cityInput"
+placeholder="Enter City Name">
+
+<button id="searchBtn">
+<i class="fa-solid fa-magnifying-glass"></i>
+</button>
+
+</div>
+
+<button id="locationBtn" class="location-btn">
+📍 Use My Location
+</button>
+
+<div id="loading"></div>
+
+<div id="error"></div>
+
+<div class="weather-card">
+
+<h2 id="city">Search A City</h2>
+
+<img
+id="icon"
+src=""
+alt="Weather Icon">
+
+<div class="weather-main">
+
+<h1 id="temp">--°C</h1>
+
+<p id="condition">
+Weather Condition
+</p>
+
+</div>
+
+<div class="details">
+
+<div class="card">
+
+<i class="fa-solid fa-droplet"></i>
+
+<h3>Humidity</h3>
+
+<p id="humidity">
+--%
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fa-solid fa-wind"></i>
+
+<h3>Wind Speed</h3>
+
+<p id="wind">
+-- m/s
+</p>
+
+</div>
+
+</div>
+
+<div class="extra-info">
+
+<div class="info">
+
+<span>Country</span>
+
+<span id="country">
+--
+</span>
+
+</div>
+
+<div class="info">
+
+<span>Updated</span>
+
+<span id="date">
+--
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
